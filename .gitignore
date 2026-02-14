@@ -1,0 +1,4 @@
+.osp/
+*.log
+.env
+/vendor/
